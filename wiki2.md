@@ -1,4 +1,4 @@
-[lab_work_А2](https://docs.google.com/document/d/1H-O3pcWcmRHCfw_uoju7OaO81CsDHPXg6RYpZ8FNCf4/edit)
+![picture](https://www.google.ru/url?sa=i&source=images&cd=&cad=rja&uact=8&ved=2ahUKEwjI9ejgo4feAhVWFogKHSIlAkoQjRx6BAgBEAU&url=https%3A%2F%2Fwww.popsci.com%2Fhow-to-photograph-the-moon&psig=AOvVaw2hGmay2WDKL-945j9dKN-T&ust=1539652787520235)[lab_work_А2](https://docs.google.com/document/d/1H-O3pcWcmRHCfw_uoju7OaO81CsDHPXg6RYpZ8FNCf4/edit)
 
 
 страница смены пароля:https://github.com/settings/admin
@@ -20,4 +20,4 @@ With GitHub Gists, we can share all the code or code snippets that we think are 
 
 
 
-![picture](https://www.google.ru/search?q=picture&oq=picture&aqs=chrome..69i57.1813j0j1&sourceid=chrome&ie=UTF-8)
+![picture](https://www.popsci.com/sites/popsci.com/files/styles/1000_1x_/public/images/2018/01/static1.squarespace-2.jpg?itok=R1-T2v1P&fc=50,50)
